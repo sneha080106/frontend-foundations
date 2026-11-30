@@ -65,3 +65,52 @@ The folders are numbered in the order I worked through them.
 | `Drum+Kit` | Drum kit images only so far. The JavaScript and audio are still to come. |
 
 
+## Folder Layout
+
+Most lesson folders follow the same pattern:
+
+```text
+N. Topic/
+├── index.html       # starting point for the exercise
+├── goal.png         # screenshot of the target result
+├── solution.html    # reference solution
+├── style.css        # stylesheet (CSS lessons)
+└── assets/images/   # images used by the page
+```
+
+## Running a Project Locally
+
+1. Clone the repository.
+
+   ```bash
+   git clone https://github.com/sneha080106/frontend-foundations.git
+   cd frontend-foundations
+   ```
+
+2. Open the `index.html` (or `solution.html`) file of any lesson in your browser. In VS Code you can also use the Live Server extension for auto-reload.
+
+The Bootstrap lessons and some pages load Bootstrap and Google Fonts from a CDN, so an internet connection is needed to see them styled correctly.
+
+## Concepts Covered
+
+- Semantic HTML5, lists, links, images and relative file paths
+- CSS selectors, specificity basics, colors, typography and the box model
+- Positioning, `display`, float, Flexbox and CSS Grid
+- Media queries and responsive design
+- Bootstrap 5 components and its grid system
+- JavaScript basics: variables, `Math.random`, conditionals and DOM manipulation (`querySelector`, `setAttribute`, `innerHTML`)
+
+## Tech Stack
+
+HTML5 · CSS3 · Bootstrap 5 · JavaScript (vanilla) · Git and GitHub
+
+## Roadmap
+
+- Finish the Drum Kit project (event listeners and audio)
+- More JavaScript: DOM events, functions and arrays
+- Working with APIs
+- A larger project that combines everything above
+
+## About
+
+Built by [Sneha](https://github.com/sneha080106) as part of learning frontend development step by step.
